@@ -2,6 +2,8 @@
 
 Upload a small CSV to S3 and follow it through two Lambda functions to DynamoDB. Each file version produces a receipt alongside its rows. A REST API reads the same table and keeps application writes separate from imports. The stack also manages a dedicated EC2 instance on a weekday schedule.
 
+[Detailed end-to-end architecture](docs/end-to-end-architecture.md)
+
 [Architecture](#architecture) · [Offline tests](#offline-tests) · [Deployment](#deployment) · [Costs](#costs) · [Cleanup](#cleanup) · [Screenshot gallery](#screenshot-gallery)
 
 ## What the demo showed
